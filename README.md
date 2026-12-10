@@ -3,10 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/raajeshmenghwar"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://medium.com/@raajeshmenghwar"><b>Medium</b></a> &nbsp;·&nbsp;
-  <a href="mailto:raajeshmenghwar@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://www.fiverr.com/menghwarrajesh"><b>Wazuh services</b></a>
+  <a href="https://linkedin.com/in/raajeshmenghwar"><img src="./assets/linkedin.svg" alt="LinkedIn" height="40" /></a>&nbsp;
+  <a href="https://medium.com/@raajeshmenghwar"><img src="./assets/medium.svg" alt="Medium" height="40" /></a>&nbsp;
+  <a href="mailto:raajeshmenghwar@gmail.com"><img src="./assets/email.svg" alt="Email" height="40" /></a>
 </p>
 
 ---
@@ -29,10 +28,10 @@ I'm a SOC analyst and Wazuh SIEM engineer. I build security monitoring that turn
 | **Detection & response** | Rule and decoder development, ATT&CK mapping, incident investigation |
 | **Integrations** | pfSense, Suricata, Microsoft 365, VirusTotal, Slack, TheHive |
 
-### Tech stack
+### Tools of Trade
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Tech stack: Wazuh, Elastic, OpenSearch, pfSense, Cloudflare, VirusTotal, Wireshark, Kali Linux, Linux, Ubuntu, Windows, Docker, AWS, Azure, Google Cloud, Python, PowerShell, Bash" width="100%" />
+  <img src="./assets/stack.svg" alt="Tools of Trade: Wazuh, IBM QRadar, TrendAI, Cloudflare, pfSense, Linux, Kali Linux, Windows Server, Docker, Azure, VMware, Suricata, Wireshark, Nmap, Bash, Python, Git" width="100%" />
 </p>
 
 ### Featured work
@@ -52,5 +51,5 @@ I'm a SOC analyst and Wazuh SIEM engineer. I build security monitoring that turn
 ---
 
 <p align="center">
-  <sub>Open to Wazuh SIEM deployment, tuning and detection engineering work · All security work is defensive and within authorized scope</sub>
+  <sub>Open to Wazuh SIEM deployment, tuning and detection engineering work (<a href="https://www.fiverr.com/menghwarrajesh">Wazuh services</a>) · All security work is defensive and within authorized scope</sub>
 </p>
