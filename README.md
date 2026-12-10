@@ -1,25 +1,111 @@
-# Hi 👋, I'm Rajesh Kumar
-### Cyber Security Engineer · SOC Analyst · Defensive Security
+<div align="center">
 
-Hey! Wanna play some CTFs? Here's where you can find me:
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2800&pause=900&color=EE2E2E&center=true&vCenter=true&width=760&lines=Rajesh+Kumar+%7C+Cyber+Security+Engineer;SOC+Analyst+%C2%B7+Wazuh+SIEM+Engineer;Detection+Engineering+%C2%B7+Threat+Hunting;Blue+team+that+thinks+like+red." alt="Rajesh Kumar — Cyber Security Engineer" />
 
-[![HackTheBox](https://img.shields.io/badge/HackTheBox-raajeshmenghwar-green?logo=hackthebox)](https://www.hackthebox.eu/home/users/profile/raajeshmenghwar)  [![TryHackMe](https://img.shields.io/badge/TryHackMe-Profile-blue?logo=tryhackme)](https://tryhackme.com/p/rajeshmenghwar)  [![LetsDefend](https://img.shields.io/badge/LetsDefend-Profile-orange?logo=securityscorecard)](https://app.letsdefend.io/user/rajeshmenghwar)
+**Security monitoring · SIEM engineering · Detection & response**
 
-![Profile Views](https://komarev.com/ghpvc/?username=raajeshmenghwar&label=Profile%20views&color=0e75b6&style=flat)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-raajeshmenghwar-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/raajeshmenghwar)
+[![Medium](https://img.shields.io/badge/Medium-Write--ups-111111?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@raajeshmenghwar)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Wazuh_Services-111111?style=for-the-badge&logo=fiverr&logoColor=1DBF73)](https://www.fiverr.com/menghwarrajesh)
+[![Email](https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge&logo=gmail&logoColor=EE2E2E)](mailto:raajeshmenghwar@gmail.com)
 
-- 🔭 I’m currently working on **Security Monitoring, SIEM Engineering, and SOC Operations**  
-- 🌱 Deepening expertise in **Detection Engineering & Incident Response**  
-- 💬 Focus areas: **Logs, alerts, telemetry, investigations**  
-- 📫 Reach me at **raajeshmenghwar@gmail.com**  
+</div>
 
-<h3 align="left">Hands on With Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/raajeshmenghwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="raajeshmenghwar" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/raajeshmenghwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="raajeshmenghwar" height="30" width="40" /></a>
-<a href="https://instagram.com/raajeshmenghwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="raajeshmenghwar" height="30" width="40" /></a>
-<a href="https://medium.com/@raajeshmenghwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@raajeshmenghwar" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/raajeshmenghwar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="raajeshmenghwar" height="30" width="40" /></a>
-</p>
+```bash
+┌──(rkum4r㉿indus-soc)-[~]
+└─$ whoami --verbose
+
+name        : Rajesh Kumar
+role        : SOC Analyst, banking sector  |  Freelance Wazuh SIEM engineer
+based_in    : Hyderabad, Sindh, Pakistan
+focus       : SIEM architecture · log onboarding · detection engineering · incident triage
+track       : 11+ Wazuh deployments for international clients since 2024
+community   : Wazuh Ambassadors Program (member)
+certs       : CompTIA Security+ (SY0-701)
+education   : B.E. Software Engineering, Mehran UET (2025)
+mindset     : Defend like an engineer, investigate like an attacker.
+```
+
+### 🛡️ What I do
+
+- **Build SIEMs from scratch.** I architect and deploy Wazuh on Ubuntu, Debian/RHEL/Rocky, Docker and AWS, Azure or GCP, then onboard firewalls, IDS, endpoints and cloud logs.
+- **Engineer detections.** I write custom decoders and rules, map them to MITRE ATT&CK, and tune out noise so alerts mean something.
+- **Run SOC operations.** I monitor alerts, triage incidents, analyse phishing and investigate IPs and IOCs in a 24/7 banking SOC.
+- **Integrate the stack.** pfSense, Suricata, Microsoft 365, VirusTotal, Slack, TheHive and more, wired into one pipeline.
+
+### 🔬 Featured work
+
+| Project | What it shows |
+|---|---|
+| 🏴 **[Indus Systems SIEM/SOC Lab](https://github.com/raajeshmenghwar/wazuh-soc-siem-solution)** | A Wazuh SOC pipeline covering pfSense, Suricata, Microsoft 365 and Linux telemetry, with Slack alerting. Includes an architecture diagram, a case study and guides. |
+| 🔎 **[Threat Detection: ELK + Sysmon + YARA](https://github.com/raajeshmenghwar/Threat-Detection-ELK-Sysmon-YARA)** | A threat-hunting environment with Elastic, Sysmon telemetry, YARA rules and AlienVault OTX intel |
+| 🧪 **[Wazuh + VirusTotal](https://github.com/raajeshmenghwar/Wazuh-SIEM-Integration-with-VirusTotal)** | FIM events enriched with VirusTotal reputation for real-time malware detection |
+| 🎣 **[Phishing Email Analysis](https://github.com/raajeshmenghwar/Phishing-Email-Analysis)** | Header, SPF and attachment analysis with `emldump.py` and VirusTotal |
+| 🖥️ **[Windows Endpoint Analysis](https://github.com/raajeshmenghwar/Windows-Endpoint-Analysis)** | A structured approach to investigating a Windows host |
+| 🗺️ **[Cyber Security: Basic to Advanced](https://github.com/raajeshmenghwar/Cyber-Security-basic-to-advance)** | A learning roadmap for people starting in security |
+
+<div align="center">
+  <a href="https://github.com/raajeshmenghwar/wazuh-soc-siem-solution">
+    <img src="https://raw.githubusercontent.com/raajeshmenghwar/wazuh-soc-siem-solution/main/assets/Indus-Systems-SIEM-Solution.png" alt="Indus Systems SIEM/SOC Lab architecture" width="92%" />
+  </a>
+  <br/><sub>Indus Systems SIEM/SOC Lab: Wazuh reference architecture</sub>
+</div>
+
+### 🧰 Arsenal
+
+**SIEM & detection**
+![Wazuh](https://img.shields.io/badge/Wazuh-111111?style=flat-square&logoColor=white)
+![Elastic](https://img.shields.io/badge/Elastic-111111?style=flat-square&logo=elastic&logoColor=white)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-111111?style=flat-square&logo=opensearch&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-111111?style=flat-square&logo=kibana&logoColor=white)
+![Sigma](https://img.shields.io/badge/Sigma-111111?style=flat-square)
+![YARA](https://img.shields.io/badge/YARA-111111?style=flat-square)
+![Sysmon](https://img.shields.io/badge/Sysmon-111111?style=flat-square)
+![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-111111?style=flat-square)
+
+**Network & response**
+![pfSense](https://img.shields.io/badge/pfSense-111111?style=flat-square&logo=pfsense&logoColor=white)
+![Suricata](https://img.shields.io/badge/Suricata-111111?style=flat-square)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_WAF-111111?style=flat-square&logo=cloudflare&logoColor=white)
+![TheHive](https://img.shields.io/badge/TheHive-111111?style=flat-square)
+![VirusTotal](https://img.shields.io/badge/VirusTotal-111111?style=flat-square&logo=virustotal&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-111111?style=flat-square&logo=wireshark&logoColor=white)
+
+**Platforms & scripting**
+![Linux](https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white)
+![Kali](https://img.shields.io/badge/Kali_Linux-111111?style=flat-square&logo=kalilinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-111111?style=flat-square&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-111111?style=flat-square&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-111111?style=flat-square&logo=googlecloud&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-111111?style=flat-square&logo=vmware&logoColor=white)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-111111?style=flat-square&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+
+### 🎯 Training grounds
+
+[![HackTheBox](https://img.shields.io/badge/Hack_The_Box-raajeshmenghwar-111111?style=flat-square&logo=hackthebox&logoColor=9FEF00)](https://www.hackthebox.eu/home/users/profile/raajeshmenghwar)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-rajeshmenghwar-111111?style=flat-square&logo=tryhackme&logoColor=EE2E2E)](https://tryhackme.com/p/rajeshmenghwar)
+[![LetsDefend](https://img.shields.io/badge/LetsDefend-rajeshmenghwar-111111?style=flat-square)](https://app.letsdefend.io/user/rajeshmenghwar)
+
+### 📡 Currently
+
+- 🔧 Building an enterprise-grade Wazuh lab: Active Directory, Sysmon, custom detection packs and high availability
+- ✍️ Writing integration guides for pfSense, Suricata and Microsoft 365 with Wazuh
+- 🧱 Building **Indus Ledger**, a SOC tracking app for advisories, incident escalations and phishing triage
+- 📚 Going deeper into QRadar, SOAR and WAF monitoring
+
+---
+
+<div align="center">
+
+**Need a Wazuh SIEM deployed, fixed or tuned?** [Reach out on LinkedIn](https://linkedin.com/in/raajeshmenghwar) or [email me](mailto:raajeshmenghwar@gmail.com).
+
+<sub>All security work is defensive and performed within authorized scope.</sub>
+
+</div>
