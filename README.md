@@ -15,7 +15,6 @@
 I'm a SOC analyst and Wazuh SIEM engineer. I build security monitoring that turns raw logs into alerts a team can act on.
 
 - **SOC operations:** alert triage, incident investigation, phishing analysis and IOC enrichment in a 24/7 SOC.
-- **SIEM engineering:** 11+ Wazuh deployments for international clients since 2024, from architecture and log onboarding to alerting.
 - **Detection engineering:** custom decoders and rules, MITRE ATT&CK mapping, and tuning that cuts noise.
 - **Credentials:** CompTIA Security+ (SY0-701) · B.E. Software Engineering · Wazuh Ambassadors Program member.
 
